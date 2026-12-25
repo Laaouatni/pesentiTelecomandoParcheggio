@@ -1,5 +1,7 @@
 # pesentiTelecomandoParcheggio
 
+> ⚠️ this repo is part of a group of repo that connect together so use to have a better understanding of the system before seeing this repo: https://github.com/Laaouatni/pesentiSmartParkingSystem
+
 Interfaccia web per comandare i cancelli d'ingresso e d'uscita del sistema di
 parcheggio Pesenti. È una pagina HTML, CSS e JavaScript che si collega al
 middleware WebSocket, mostra lo stato dei due cancelli con pulsanti e immagini
